@@ -1,20 +1,20 @@
 {
-  "name": "octodns",
-  "package": "octodns",
-  "version": "1.0.0",
-  "title": "مكتبة octodns — مكتبة octodns للغة APL للغة APL",
-  "description": "مكتبة octodns للغة APL. كلمات عربية للغة APL تلف حزمة octodns.",
-  "entry": "octodns_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "octodns"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "octodns"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-octodns"
+ "name": "octodns",
+ "package": "octodns",
+ "version": "1.0.0",
+ "title": "مكتبة octodns للغة APL",
+ "description": "مكتبة octodns للغة APL. كلمات عربية للغة APL تلف حزمة octodns.",
+ "entry": "octodns_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "octodns"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "octodns"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-octodns"
 }
