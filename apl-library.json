@@ -3,7 +3,7 @@
  "package": "octodns",
  "version": "1.0.0",
  "title": "مكتبة octodns للغة APL",
- "description": "مكتبة octodns للغة APL. كلمات عربية للغة APL تلف حزمة octodns.",
+ "description": "إدارة سجلات DNS كشيفرة بأسماء عربية: المقارنة والتخطيط والمزوّدون.",
  "entry": "octodns_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
